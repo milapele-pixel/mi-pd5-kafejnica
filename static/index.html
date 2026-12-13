@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="lv">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kafejnīca „Pupiņa”</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+    <header class="lapas-galvene">
+        <h1>Kafejnīca „Pupiņa”</h1>
+    </header>
+
+    <main class="izkartojums">
+        <section id="edienkarte" class="panelis" aria-labelledby="edienkartes-virsraksts">
+            <h2 id="edienkartes-virsraksts">Ēdienkarte</h2>
+            <p id="edienkartes-zina" role="status">Ielādē ēdienkarti…</p>
+            <div id="edienu-kategorijas"></div>
+        </section>
+
+        <div class="sanu-sleja">
+            <form id="pasutijuma-forma" class="panelis" aria-labelledby="pasutijuma-virsraksts">
+                <h2 id="pasutijuma-virsraksts">Tavs pasūtījums</h2>
+                <label for="klients">Vārds</label>
+                <input id="klients" name="klients" type="text" autocomplete="given-name">
+                <p id="kopsumma" class="kopsumma">Kopā: 0,00 €</p>
+                <button id="pasutit" type="submit" disabled>Pasūtīt</button>
+                <p id="pasutijuma-zina" class="zina" role="status"></p>
+            </form>
+
+            <section id="statuss" class="panelis" aria-labelledby="statusa-virsraksts">
+                <h2 id="statusa-virsraksts">Pasūtījuma statuss</h2>
+                <form id="statusa-forma">
+                    <label for="pasutijuma-numurs">Pasūtījuma numurs</label>
+                    <input id="pasutijuma-numurs" name="numurs" type="text" inputmode="numeric">
+                    <button id="parbaudit" type="submit">Pārbaudīt</button>
+                </form>
+                <div id="statusa-rezultats" class="zina" role="status"></div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
